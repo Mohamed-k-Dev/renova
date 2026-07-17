@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+  
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-card: var(--brand-card);
+  --color-brand-border: var(--brand-border);
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  /* Default Dark Mode */
+  --primary: #0ea5e9; /* Sky 500 */
+  --primary-dark: #0284c7; /* Sky 600 */
+  --secondary: #c084fc; /* Purple 400 */
+  --tertiary: #10b981; /* Emerald 500 */
+  
+  --brand-bg: #020617; /* Slate 950 */
+  --brand-dark: #f8fafc; /* Slate 50 */
+  --brand-muted: #94a3b8; /* Slate 400 */
+  --brand-card: #0f172a; /* Slate 900 */
+  --brand-border: #1e293b; /* Slate 800 */
+}
+
+/* Light Mode Override */
+.light {
+  --primary: #10b981; /* Emerald 500 */
+  --primary-dark: #059669; /* Emerald 600 */
+  --secondary: #059669; /* Emerald 600 */
+  --tertiary: #0ea5e9; /* Sky 500 */
+  
+  --brand-bg: #f8fafc; /* Slate 50 */
+  --brand-dark: #0f172a; /* Slate 900 */
+  --brand-muted: #475569; /* Slate 600 */
+  --brand-card: #ffffff; /* White */
+  --brand-border: #e2e8f0; /* Slate 200 */
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: var(--brand-dark);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "EcoCycle Systems",
+  "description": "High-performance e-waste recycling solutions and STEM kits with real-time performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
